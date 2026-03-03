@@ -1,0 +1,15 @@
+export const AuthAPIEndpoint = {
+  register: "/auth/register",
+  login: "/auth/login",
+  forgotPassword: "/auth/password/forgot",
+  verifyAccount: "/auth/verify/email",
+  resetPassword: "/auth/password/reset",
+  logout: "/auth/logout",
+  MFASetup: "/auth/mfa/setup",
+  verifyMFA: "/auth/mfa/verify",
+  revokeMFA: "/auth/mfa/revoke",
+  VerifyMFALogin: "/auth/mfa/verify-login",
+  getUserSession: "/auth/session/current",
+  getAllSessions: "/auth/session/all",
+  sessionDelete: (id: string) => `/auth/session/${id}`,
+};

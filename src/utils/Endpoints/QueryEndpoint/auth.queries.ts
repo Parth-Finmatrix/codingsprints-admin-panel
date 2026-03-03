@@ -1,0 +1,15 @@
+export const AuthQueriesEndpoint = {
+  login: "login",
+  register: "register",
+  forgotPassword: "forgotPassword",
+  resetPassword: "resetPassword",
+  verifyAccount: "verifyAccount",
+  logout: "logout",
+  MFASetup: "MFASetup",
+  verifyMFA: "verifyMFA",
+  revokeMFA: "revokeMFA",
+  VerifyMFALogin: "VerifyMFALogin",
+  getUserSession: "getUserSession",
+  getAllSessions: "getAllSessions",
+  sessionDelete: "sessionDelete",
+};
